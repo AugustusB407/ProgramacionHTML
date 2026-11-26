@@ -328,12 +328,11 @@
 
   .nube-1 {
     position: absolute;
-    animation: cruzarCielo 30s linear infinite;
+    animation: cruzarCielo 25s linear infinite;
 }
   .nube-2 {
     position: absolute;
-    animation: cruzarCielo 20s linear infinite;
-    animation-delay: 9s;
+    animation: cruzarCielo 30s linear infinite;
 }
 
 @keyframes cruzarCielo {

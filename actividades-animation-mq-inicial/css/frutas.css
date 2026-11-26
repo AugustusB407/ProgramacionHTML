@@ -2,4 +2,24 @@ html {
         font-family: sans-serif;
         font-size: 10px;
 }
-	
+
+.a32 {
+        display: flex;
+}
+
+.a32 .ficha {
+        display: flex;
+        width: 250px;
+}
+
+.a32 .ficha .parte {
+        border-left: 1px solid black;
+}
+
+.a32 .ficha .p1 {
+        align-self: center;
+}
+
+.a32 .ficha .p2 {
+        border-bottom: 1px solid black;
+}
