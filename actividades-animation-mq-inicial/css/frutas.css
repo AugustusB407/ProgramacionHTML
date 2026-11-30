@@ -1,25 +1,85 @@
+/* Propiedades comunes */
+* {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+}
+
 html {
         font-family: sans-serif;
         font-size: 10px;
 }
+div.ficha {
+        border: black 1px solid;
+        margin: 10px;
+}
+article p {
+        margin: 0;
+        padding: 5px;
+}
+p.p1 {
+        text-align: center;
+}
+p.p2 {
+        padding: 5px 0;
+        background-color: lightgray;
+        font-size: 150%;
+        font-weight: bold;
+        text-align: center;
+}
+p.p3 {
+        text-align: justify;
+}
+i.material-icons {
+        font-size: 70px;
+}
 
-.a32 {
+article div.ficha {
+        width: 80%;
+}
+
+article p.p1 {
+        font-size: 600%;
+        text-align: center;
+}
+
+article{
         display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
 }
 
-.a32 .ficha {
-        display: flex;
-        width: 250px;
+@media screen and (width >= 768) {
+        article div.ficha {
+                display: flex;
+                flex-direction: row;
+                width: 300px;
+        }
+        article p.p1 {
+                align-self: center;
+        }
+
+        article p.p2 {
+                border-bottom: black 2px solid;
+        }
+
+        article div.parte {
+                display: flex;
+                flex-direction: column;
+                border-left: black 2px solid;
+        }
+        
+        article {
+                justify-content: flex-start;
+        }
 }
 
-.a32 .ficha .parte {
-        border-left: 1px solid black;
+@media screen and (width < 1024) {
+        article div.ficha {
+                width: 45vw;
+        }
 }
 
-.a32 .ficha .p1 {
-        align-self: center;
-}
-
-.a32 .ficha .p2 {
-        border-bottom: 1px solid black;
+@media screen and (width < 1024) {
+        
 }
