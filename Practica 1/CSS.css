@@ -1,0 +1,12 @@
+header, main, footer {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 768px) {
+    /* Aquí escribes los cambios para tablet */
+}
+
+@media (min-width: 1024px) {
+    /* Aquí escribes los cambios para escritorio */
+}
